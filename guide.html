@@ -103,13 +103,15 @@
 <li>按 <code>Win + R</code>，输入 <code>winver</code>，回车。使用 Windows 11，或 Windows 10 版本 2004（内部版本 19041）及以上。</li>
 <li>准备能正常播放的耳机。想用语音再接麦克风，没有麦克风也能用「文字试问」。安装版自带本地语音识别、两套中文播报音色和 WebView2 运行时安装程序，无需安装 Python 或下载源码。问答大模型需另行接入。</li>
 </ol>
-<h3 id="只下载这两个文件">只下载这两个文件</h3>
-<p>从 <a href="https://github.com/xxushengcchen/LittleNavigator/releases/tag/v2.0.1">GitHub</a> 或 <a href="https://www.kdocs.cn/l/cu3tc7MWjRKP">金山文档</a> 任选一个渠道下载安装包。请核对文件名，确认是下表中的 <strong>v2.0.1</strong> 安装包。</p>
-<p>校验清单请统一从 GitHub v2.0.1 发布页的 <strong>Assets</strong> 下载。也可以点击下表中的文件名，直接从 GitHub 下载对应文件。把两个文件保存到同一个文件夹。</p>
+<h3 id="选择一个下载渠道">选择一个下载渠道</h3>
+<ul>
+<li><strong>GitHub</strong>　点击下表中的文件名，或从 <a href="https://github.com/xxushengcchen/LittleNavigator/releases/tag/v2.0.1">v2.0.1 官方发布页</a> 下载安装程序和校验清单，保存到同一个文件夹。</li>
+<li><strong>金山文档</strong>　<a href="https://www.kdocs.cn/l/cfu9ByTbZukD">下载 ZIP 压缩包</a>。下载完成后，右键点击 <code>LittleNavigator-2.0.1-Setup-x64.zip</code>，选择「全部解压」。解压后就能看到下表中的两个文件，无需重复下载。</li>
+</ul>
 <table>
 <thead>
 <tr>
-<th scope="col">要下载的文件</th>
+<th scope="col">文件名（点击从 GitHub 下载）</th>
 <th scope="col">用途</th>
 </tr>
 </thead>
@@ -122,11 +124,11 @@
 <td>这版的校验清单。如果浏览器直接显示文字，按 <code>Ctrl + S</code> 保存</td>
 </tr>
 </tbody></table>
-<p>看到 <code>Source code (zip)</code> 或 <code>Source code (tar.gz)</code> 可以跳过。下载了它们，解压后找不到安装程序是正常的。</p>
-<h3 id="在下载文件夹里校验">在下载文件夹里校验</h3>
+<p>GitHub 发布页里的 <code>Source code (zip)</code> 和 <code>Source code (tar.gz)</code> 只包含源码，安装时可以跳过。</p>
+<h3 id="校验安装程序">校验安装程序</h3>
 <ol>
-<li>在浏览器按 <code>Ctrl + J</code>，找到安装包，点文件夹图标或「在文件夹中显示」。</li>
-<li>在弹出的资源管理器按 <code>Alt + D</code>，输入 <code>powershell</code> 并回车。这样打开的命令行已经在下载目录里。</li>
+<li>打开存放 EXE 和 <code>SHA256SUMS.txt</code> 的文件夹。使用金山文档时，请进入解压后的文件夹。下面的校验值对应其中的 EXE。</li>
+<li>在资源管理器按 <code>Alt + D</code>，输入 <code>powershell</code> 并回车。这样打开的命令行就在当前文件夹里。</li>
 <li>把下面两行粘进去，按回车。第一行计算安装包的 SHA-256 校验值，第二行读出官方清单。</li>
 </ol>
 <pre><code class="language-powershell">(Get-FileHash -LiteralPath &#39;.\LittleNavigator-2.0.1-Setup-x64.exe&#39; -Algorithm SHA256).Hash
@@ -137,7 +139,7 @@ Get-Content -LiteralPath &#39;.\SHA256SUMS.txt&#39;
 </code></pre>
 <ul>
 <li>找不到文件？检查两项是否都下载完成，是否有 <code>(1)</code>、重复的 <code>.txt</code> 或不同版本号。让命令中的文件名与实际文件一致。</li>
-<li>不一致？停止安装，重新从同一官方发布页下载两项再对比。其他版本用各自的校验清单。</li>
+<li>不一致？停止安装，从 GitHub 官方发布页重新下载这两个文件再对比。其他版本用各自的校验清单。</li>
 <li>提示未知发布者？本版安装包未做代码签名。校验值能帮助发现文件差异。来源不明、校验不符或安全软件报警时，请先停下核实，保留安全防护。</li>
 </ul>
 <h2 id="02-安装和首次启动"><span><span class="mono">02</span> 安装和首次启动</span></h2>

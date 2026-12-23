@@ -208,10 +208,11 @@
             <p><strong>官方安装包供个人非商业使用，永久免费。</strong>问答大模型需另行接入。第三方云端模型和语音服务可能另行收费。</p>
             <p>Windows 10（2004 或更高版本）或 Windows 11，均需 x64。安装包约 620 MiB，内含中文语音识别、两套本地音色和 WebView2 离线安装组件。</p>
             <div class="site-actions">
-              <a class="button primary" href="https://github.com/xxushengcchen/LittleNavigator/releases/download/v2.0.1/LittleNavigator-2.0.1-Setup-x64.exe">GitHub 下载</a>
-              <a class="button" href="https://www.kdocs.cn/l/cu3tc7MWjRKP">金山文档下载</a>
+              <a class="button primary" href="https://github.com/xxushengcchen/LittleNavigator/releases/download/v2.0.1/LittleNavigator-2.0.1-Setup-x64.exe">GitHub 下载（EXE）</a>
+              <a class="button" href="https://www.kdocs.cn/l/cfu9ByTbZukD">金山文档下载（ZIP）</a>
             </div>
-            <p>安装包未签名。无论从哪个渠道下载，都请核对版本，并从 <a href="https://github.com/xxushengcchen/LittleNavigator/releases/tag/v2.0.1">GitHub 官方发布页</a>下载 <a href="https://github.com/xxushengcchen/LittleNavigator/releases/download/v2.0.1/SHA256SUMS.txt">v2.0.1 校验清单</a>。在下载目录打开 PowerShell，运行下方命令。</p>
+            <p>从 GitHub 下载时，请将 <a href="https://github.com/xxushengcchen/LittleNavigator/releases/download/v2.0.1/SHA256SUMS.txt">校验清单</a>和安装包保存在同一文件夹。金山文档的 ZIP 已包含这两个文件，请先解压。</p>
+            <p>安装包未签名。请在 EXE 所在文件夹打开 PowerShell，运行下方命令校验安装程序。<a href="https://github.com/xxushengcchen/LittleNavigator/releases/tag/v2.0.1">查看 GitHub 官方发布页</a></p>
             <pre><code id="hash-command">(Get-FileHash -LiteralPath '.\LittleNavigator-2.0.1-Setup-x64.exe' -Algorithm SHA256).Hash</code></pre>
             <div class="row"><button id="copy-sha" type="button">复制校验命令</button><span id="copy-status" class="meta" role="status"></span></div>
           </div>
